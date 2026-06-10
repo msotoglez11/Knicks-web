@@ -1,0 +1,489 @@
+/* Knicks colors: orange #fe681b, navy #003e7e */
+
+body {
+    margin: 0;
+font-family: "Anton SC",sans-serif;
+font-weight:400;
+font-style:normal; 
+}
+
+.anton-sc-regular {
+  font-family: "Anton SC", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* ── Header ── */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #003e7e;
+    border-bottom: 4px solid #fe681b;
+    padding: 0 2rem;
+    height: 80px;
+}
+
+main{
+    width:100%;
+    box-sizing: border-box;
+}
+.MAIN1{
+    display:flex;
+    flex-direction:column;
+    justify-content: flex-start;
+    align-items:stretch;
+    
+
+}
+.Fixtures{
+    list-style:none;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+
+
+}
+
+header img {
+    height: 60px;
+    display: block;
+}
+
+/* ── Nav lists ── */
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 0.5rem;
+}
+.Fixtures a{
+    text-decoration:none;
+    display:flex;
+    color: white;
+    background-color:transparent;
+    border:2px solid #fe681b;
+    border-radius:20px;
+    padding:6px 14px;
+    font-size:0.85rem;
+    letter-spacing:0.05rem;
+    transition:background-color 0.2s, color 0.2s;
+}
+.Team a{
+    text-decoration:none;
+    display:flex;
+    color:white;
+    background-color:transparent;
+    border:2px solid #fe681b;
+    border-radius:0px;
+    padding:6px 14px;
+    font-size:0.85 rem;
+    letter-spacing:0.05rem;
+    transition:background-color 0.2s, color, 0.2s;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    background-color: transparent;
+    border: 2px solid #fe681b;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.menu a:hover {
+    background-color: #fe681b;
+    color: white;
+}
+.Fixtures a:hover{
+    background-color:#fe681b;
+    color:blue;
+}
+
+.main-menu
+{
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+    align-items:center;
+    background-color: #003e7e;
+    border-bottom:4px solid #fe681b;
+    padding: 0 2rem;
+    height:200px;
+    width:100%;
+    box-sizing: border-box;
+}
+ul{
+    padding-left:0;
+    margin:0;
+}
+.parag{
+    color:white;
+    max-width:300px;
+    font-size:x-large;
+}
+.nbalogo img{
+    width:80px;
+    height:auto;
+}
+.action-pic img{
+    height:150px;
+    width:auto;
+}
+.Team{
+    list-style:none;
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:8px;
+}
+.nba {
+    width:80px;
+    height:auto;
+}
+.EC {
+    height:100px;
+    width:auto;
+}
+.nike{
+    height:80px;
+    width:auto;
+}
+footer{
+    background-color:#003e7e;
+    color:white;
+    padding:2rem;
+
+
+}
+
+.logos{
+    display:flex;
+    justify-content: space-around;
+    align-items:center;
+    padding-bottom:1.5rem;
+
+}
+
+hr{
+    border:1px solid rgba(255,255,255,0.2);
+    margin-bottom:1.5rem;
+
+}
+
+.footer-bottom{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.media-links{
+    display:flex;
+    flex-direction: row;
+    justify-content: stretch;
+
+    list-style: none;
+    gap:1rem;
+}
+.media-links a{
+    text-decoration:none;
+    color:white;
+    background-color: transparent;
+    border:2px solid #fe681b;
+    padding:6px 14px;
+    font-size:0.85rem;
+    letter-spacing:0.05rem;
+    transition:background-color 0.2s, color0.2s;
+    display:inline-flex;
+    align-items:center;
+    padding:4px;
+}
+.insta{
+    height:60px;
+    width:auto;
+}
+.x{
+    height:60px;
+    width:auto;
+}
+.face{
+    height:60px;
+    width:auto;
+}
+
+
+.content{
+    display:flex;
+    gap:2rem;
+    padding:2rem;
+    background-color: white;
+    color:#003e7e;
+}
+.news{
+    flex:2;
+    position:relative;
+}
+.news-featured{
+    position:relative;
+}
+
+.news-featured img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.news-featured-text{
+    position:absolute;
+    botttom:0;
+    left:0;
+    right:0;
+    background:rgba(0,0,0,0.6);
+    color:white;
+    padding:1rem;
+}
+
+.news-featured-text h3{
+    margin:0;
+    font-size:1 4rem;
+
+}
+.news-sidebar{
+    flex:1;
+}
+
+.news-item{
+    border-bottom: 1px solid rgba(0,62, 126, 0.2);
+    padding:1rem 0;
+}
+
+.news-date {
+    color:#fe681b;
+    font-size:0.8rem;
+    margin: 0 0 0.25rem 0;
+}
+.news-item h3{
+    margin:0;
+    font-size: 1rem;
+}
+.news a{
+    text-decoration:none;
+    color: inherit;
+}
+.featured-text a:hover{
+    text-decoration:none;
+    transform: scale(1.05);
+    display:inline-block;
+}
+.news-item a{
+    text-decoration:none;
+    color:inherit;
+}
+.news-item a:hover{
+    text-decoration:none;
+    transform:scale(1.05);
+    display:inline-block;
+}
+.main-header img{
+    height:60px;
+    width:auto;
+}
+.main-header{
+    display:flex;
+    align-items:center;
+    gap:3rem;
+    justify-content: flex-start;
+}
+.main-header-options ul{
+    display:flex;
+    flex-direction:row;
+    gap:2rem;
+    margin:0;
+    padding:0;
+    list-style:none;
+}
+.main-header-options a{
+    text-decoration: none;
+    color:white;
+    font-size:1rem;
+    letter-spacing:0.05rem;
+}
+/*roster.html
+*/
+.roster-head{
+    padding:2rem;
+    color:#003e7e;
+}
+.roster-grid{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:1.5rem;
+    padding:2rem;
+}
+.player-card{
+    cursor:pointer;
+}
+.player-img-wrap{
+    position:relative;
+}
+.player-img-wrap img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+.player-number {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #003e7e;
+  color: white;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.player-firstname {
+  color: #6b7280;
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+}
+
+.player-lastname {
+  color: #003e7e;
+  font-weight: bold;
+  margin: 0;
+  font-size: 1.1rem;
+}
+/* schedule.html
+*/
+.schedule-header{
+    
+    padding:2rem 2rem 1rem;
+    color: #003e7e;
+}
+.schedule-stats{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+    gap:1rem;
+    border:1px solid #e2e8f0;
+    margin:0 2rem 2rem;
+}
+.stat-item{
+    flex:1;
+    text-align:center;
+    padding:1.25rem;
+    border-right:1px solid #e2e8f0;
+}
+.stat-item:last-child{
+    border-right:none;
+}
+.stat-item p{
+    margin:0;
+    color:#6b7280;
+    font-size:0.9rem;
+
+}
+.stat-item h2{
+    margin:0.25rem 0 0;
+    color:#003e7e;
+    font-size:1.5rem;
+}
+.schedule-list{
+    margin:0 2rem;
+}
+.schedule-item{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem;
+    background: #f8fafc;
+    border:1px solid #e2e8f0;
+    margin-bottom: 0.75rem;
+    border-radius:4px;
+
+}
+.schedule-opponent{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.schedule-opponent img{
+    width: 60px;
+    height:60px;
+    object-fit:contain;
+
+}
+.schedule-opponent h3{
+    margin:0;
+    color:#003e7e;
+}
+.schedule-opponent p{
+    margin:0.25rem 0 0;
+    color:#6b7280;
+    font-size:0.9rem;
+}
+.schedule-result{
+    text-align:right;
+}
+.result-win{
+    color:#22c55e;
+    font-weight:bold;
+    margin:0;
+}
+.result-upcoming{
+    color:#fe681b;
+    font-weight:bold;
+    margin:0;
+}
+.schedule-result:last-child {
+    color:#6b7280;
+    font-size:0.9rem;
+    margin:0.25rem 0 0;
+}
+/*news.html*/
+.news-header{
+    
+    padding:2rem 2rem 1rem;
+    color: #003e7e;
+}
+.news-list{
+    padding: 0 2rem;
+}
+.news-article{
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    padding:2rem 0;
+    border-bottom: 1px solid #e2e8f0;
+
+}
+.news-article img{
+    width: 200px;
+    height: 180px;
+    object-fit: cover;
+    flex-shrink:0;
+    border-radius:4px;
+}
+.news-article-text h2{
+    color:#003e7e;
+    margin-bottom: 0.75rem;
+    font-size:1.1rem;
+}
+.news-article p{
+    color:#374151;
+    font-size:0.9rem;
+    line-height: 1.7;
+    margin-bottom: 0.75rem;
+}
+.news-meta{
+    color:#6b7280 !important;
+    font-size:0.8rem !important;
+}
